@@ -10,7 +10,6 @@ public class OlaMundo {
         String nome = "Marllon";
         String objetivo = "Desenvolvedor Backend Java";
 
-        System.out.println("Olá, mundo!");
-        System.out.printf("Sou %s e estou me preparando para ser %s.%n", nome, objetivo);
+        System.out.println("Sou " + nome + " e estou me preparando para ser " + objetivo + "."); 
     }
 }
