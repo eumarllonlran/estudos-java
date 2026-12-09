@@ -45,7 +45,7 @@ Cada etapa tem um `README.md` com o conteúdo, o checklist de progresso e os exe
 
 ## 🛠️ Ambiente
 
-- **Linguagem:** Java 21 (LTS)
+- **Linguagem:** Java 25 (LTS)
 - **Build:** Maven
 - **IDE:** IntelliJ IDEA ou VS Code
 - **Banco de dados:** PostgreSQL
