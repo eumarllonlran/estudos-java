@@ -8,6 +8,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
@@ -25,7 +26,7 @@ Este repositório reúne anotações, exercícios e projetos de cada etapa, com 
 | Etapa | Período | Foco | Status |
 | :-- | :-- | :-- | :-- |
 | [1. Fundamentos](./01-fundamentos) | dez/2026 – fev/2027 | Java, orientação a objetos, coleções, SQL e Git | 🟢 Em andamento |
-| [2. Backend](./02-backend) | mar/2027 – abr/2027 | Spring Boot, APIs REST, Spring Data JPA e PostgreSQL | 🔜 Próxima |
+| [2. Backend](./02-backend) | mar/2027 – abr/2027 | Spring Boot, APIs REST, Spring Data JPA, PostgreSQL e Spring Security (JWT) | 🔜 Próxima |
 | [3. Qualidade e entrega](./03-qualidade-e-entrega) | mai/2027 | Testes com JUnit e Mockito, Docker e CI/CD | ⏳ Planejada |
 | [Projetos](./projetos) | contínuo | Aplicações completas para o portfólio | 🛠️ Em construção |
 
@@ -65,5 +66,5 @@ Uso [Conventional Commits](https://www.conventionalcommits.org/pt-br/) em portug
 
 **Marllon Lorran** · Estudante de Engenharia de Software na UNIPÊ
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eumarllonlrn/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/eumarllonlrn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eumarllonlran0/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/eumarllonlran)
