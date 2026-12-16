@@ -7,7 +7,7 @@ Base da linguagem Java, orientação a objetos, banco de dados relacional e cont
 ## ✅ Checklist
 
 ### Java básico
-- [x] Instalação do JDK 21, configuração da IDE e primeiro programa
+- [x] Instalação do JDK 25, configuração da IDE e primeiro programa
 - [ ] Tipos primitivos, variáveis, operadores e conversão de tipos
 - [ ] Estruturas condicionais (`if`, `switch`) e de repetição (`for`, `while`)
 - [ ] Arrays e `String` (métodos mais usados, `StringBuilder`)
@@ -58,7 +58,7 @@ Base da linguagem Java, orientação a objetos, banco de dados relacional e cont
 
 ## 📚 Referências
 
-- [Documentação oficial do Java 21](https://docs.oracle.com/en/java/javase/21/)
+- [Documentação oficial do Java 25](https://docs.oracle.com/en/java/javase/25/)
 - [Dev.java: tutoriais oficiais](https://dev.java/learn/)
 - [Documentação do PostgreSQL](https://www.postgresql.org/docs/)
 - [Pro Git (livro gratuito em português)](https://git-scm.com/book/pt-br/v2)
