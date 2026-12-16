@@ -7,7 +7,7 @@ Desenvolvimento de APIs REST com Spring Boot, persistência com Spring Data JPA 
 ## ✅ Checklist
 
 ### Web e HTTP
-- [ ] Protocolo HTTP: métodos, status codes, headers e corpo da requisição
+- [ ] Protocolo HTTP: métodos, códigos de status, cabeçalhos e corpo da requisição
 - [ ] Princípios REST e boas práticas de nomenclatura de endpoints
 - [ ] JSON e testes de requisições com Postman ou Insomnia
 
@@ -19,14 +19,14 @@ Desenvolvimento de APIs REST com Spring Boot, persistência com Spring Data JPA 
 - [ ] DTOs e mapeamento entre entidades e respostas
 - [ ] Bean Validation (`@Valid`, `@NotBlank`, `@Email`)
 - [ ] Tratamento global de erros com `@RestControllerAdvice`
-- [ ] Configuração com `application.properties` e profiles
+- [ ] Configuração com `application.properties` e perfis (profiles)
 
 ### Persistência
 - [ ] JPA e Hibernate: entidades e mapeamento objeto-relacional
 - [ ] Relacionamentos: `@OneToMany`, `@ManyToOne` e `@ManyToMany`
 - [ ] Spring Data JPA: repositórios e consultas derivadas
 - [ ] Paginação e ordenação
-- [ ] Migrations com Flyway
+- [ ] Migrações de banco de dados com Flyway
 - [ ] Integração com PostgreSQL
 
 ### Segurança e documentação
