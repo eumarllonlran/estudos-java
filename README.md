@@ -7,8 +7,8 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
@@ -42,7 +42,7 @@ estudos-java/
 └── projetos/                # Projetos completos para o portfólio
 ```
 
-Cada etapa tem um `README.md` com o conteúdo, o checklist de progresso e os exercícios.
+Cada etapa tem um `README.md` com o conteúdo, o checklist de progresso e os exercícios. As pastas de anotações e exercícios são criadas conforme cada etapa avança.
 
 ## 🛠️ Ambiente
 
@@ -54,7 +54,7 @@ Cada etapa tem um `README.md` com o conteúdo, o checklist de progresso e os exe
 
 ## 📌 Convenção de commits
 
-Uso [Conventional Commits](https://www.conventionalcommits.org/pt-br/) em português:
+Uso [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/) em português:
 
 - `feat:` novo exercício ou projeto
 - `docs:` anotações e READMEs
