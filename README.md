@@ -28,9 +28,9 @@ This repository gathers notes, exercises, and projects for each stage, with prog
 | [1. Fundamentals](./01-fundamentals) | Dec 2026 – Feb 2027 | Java, object-oriented programming, collections, SQL, and Git | 🟢 In progress |
 | [2. Backend](./02-backend) | Mar 2027 – Apr 2027 | Spring Boot, REST APIs, Spring Data JPA, PostgreSQL, and Spring Security (JWT) | 🔜 Up next |
 | [3. Quality and Delivery](./03-quality-and-delivery) | May 2027 | Testing with JUnit and Mockito, Docker, and CI/CD | ⏳ Planned |
-| [Projects](./projects) | Ongoing | Complete applications for my portfolio | 🛠️ In progress |
+| [Projects](./projects) | Ongoing | Complete applications for my portfolio | ⏳ Planned |
 
-> 📅 **June 2027:** portfolio reviewed and applications sent for Java Backend internships.
+> 📅 **Goal for June 2027:** a reviewed portfolio and applications submitted for Java Backend internships.
 
 ## 📁 Repository Structure
 
