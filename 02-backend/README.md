@@ -1,59 +1,59 @@
 # 2. Backend
 
-> 📅 **Period:** March to April 2027 · 🔜 **Status:** up next
+> 📅 **Período:** março a abril de 2027 · 🔜 **Status:** próxima etapa
 
-Building REST APIs with Spring Boot, persisting data with Spring Data JPA, and applying layered architecture best practices.
+Desenvolvimento de APIs REST com Spring Boot, persistência com Spring Data JPA e boas práticas de arquitetura em camadas.
 
 ## ✅ Checklist
 
-### Web and HTTP
-- [ ] HTTP protocol: methods, status codes, headers, and request body
-- [ ] REST principles and endpoint naming best practices
-- [ ] JSON and testing requests with Postman or Insomnia
+### Web e HTTP
+- [ ] Protocolo HTTP: métodos, códigos de status, cabeçalhos e corpo da requisição
+- [ ] Princípios REST e boas práticas de nomenclatura de endpoints
+- [ ] JSON e testes de requisições com Postman ou Insomnia
 
 ### Spring Boot
-- [ ] Creating projects with Spring Initializr
-- [ ] Dependency injection and inversion of control
-- [ ] `@RestController`, `@Service`, and `@Repository`
-- [ ] Layered architecture: controller, service, and repository
-- [ ] DTOs and mapping between entities and responses
+- [ ] Criação de projetos com o Spring Initializr
+- [ ] Injeção de dependências e inversão de controle
+- [ ] `@RestController`, `@Service` e `@Repository`
+- [ ] Arquitetura em camadas: controller, service e repository
+- [ ] DTOs e mapeamento entre entidades e respostas
 - [ ] Bean Validation (`@Valid`, `@NotBlank`, `@Email`)
-- [ ] Global error handling with `@RestControllerAdvice`
-- [ ] Configuration with `application.properties` and profiles
+- [ ] Tratamento global de erros com `@RestControllerAdvice`
+- [ ] Configuração com `application.properties` e perfis (profiles)
 
-### Persistence
-- [ ] JPA and Hibernate: entities and object-relational mapping
-- [ ] Relationships: `@OneToMany`, `@ManyToOne`, and `@ManyToMany`
-- [ ] Spring Data JPA: repositories and derived queries
-- [ ] Pagination and sorting
-- [ ] Database migrations with Flyway
-- [ ] PostgreSQL integration
+### Persistência
+- [ ] JPA e Hibernate: entidades e mapeamento objeto-relacional
+- [ ] Relacionamentos: `@OneToMany`, `@ManyToOne` e `@ManyToMany`
+- [ ] Spring Data JPA: repositórios e consultas derivadas
+- [ ] Paginação e ordenação
+- [ ] Migrações de banco de dados com Flyway
+- [ ] Integração com PostgreSQL
 
-### Security and Documentation
-- [ ] Spring Security: authentication and authorization
-- [ ] Stateless authentication with JWT
-- [ ] API documentation with Swagger (springdoc-openapi)
+### Segurança e documentação
+- [ ] Spring Security: autenticação e autorização
+- [ ] Autenticação stateless com JWT
+- [ ] Documentação da API com Swagger (springdoc-openapi)
 
-## 📂 Structure
+## 📂 Organização
 
 ```text
 02-backend/
-├── README.md        # This checklist
-├── notes/           # Summaries of each topic
-└── exercises/       # Small APIs to practice each concept
+├── README.md        # Este checklist
+├── anotacoes/       # Resumos de cada assunto
+└── exercicios/      # Pequenas APIs para praticar cada conceito
 ```
 
-## 🧪 Stage Project
+## 🧪 Projeto da etapa
 
-**Hotel management REST API:** reservations, guests, and rooms, building on the database design created in college, using Spring Boot, Spring Data JPA, PostgreSQL, validation, and JWT authentication.
+**API REST de gestão hoteleira:** reservas, hóspedes e quartos, aproveitando a modelagem do banco de dados feita na graduação, com Spring Boot, Spring Data JPA, PostgreSQL, validações e autenticação com JWT.
 
-## 📚 References
+## 📚 Referências
 
-- [Spring Boot documentation](https://docs.spring.io/spring-boot/)
-- [Official Spring guides](https://spring.io/guides)
-- [Spring Data JPA documentation](https://docs.spring.io/spring-data/jpa/reference/)
-- [MDN: An overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview)
+- [Documentação do Spring Boot](https://docs.spring.io/spring-boot/)
+- [Guias oficiais do Spring](https://spring.io/guides)
+- [Documentação do Spring Data JPA](https://docs.spring.io/spring-data/jpa/reference/)
+- [MDN: visão geral do HTTP](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Overview)
 
 ---
 
-⬅️ [Stage 1: Fundamentals](../01-fundamentals) · ➡️ [Stage 3: Quality and Delivery](../03-quality-and-delivery)
+⬅️ [Etapa 1: Fundamentos](../01-fundamentos) · ➡️ [Etapa 3: Qualidade e entrega](../03-qualidade-e-entrega)
